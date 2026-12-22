@@ -1,19 +1,19 @@
-### Welcome to my GitHub! :relaxed:
-          
-<!--
-**Dani-Olv/Dani-Olv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Prazer! Eu sou a Danielle 👋
 
-Here are some ideas to get you started:
+## 🔎 Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-Link Alura: https://www.alura.com.br/artigos/como-criar-um-readme-para-seu-perfil-github
-Link emojis: https://gist.github.com/rxaviers/7360908
-Link icons: https://devicon.dev
--->
+- 📊 Interesse na área de Análise de Dados
+- 🎓 Formada em Análise e Desenvolvimento de Sistemas
+- 📍 Rio de Janeiro, RJ
+
+## 🛠️ Ferramentas
+
+Trabalho com:
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+## 📫 Contato
+
+- [LinkedIn]([https://www.linkedin.com/in/seu-usuario](https://www.linkedin.com/in/danielle-olv/))
