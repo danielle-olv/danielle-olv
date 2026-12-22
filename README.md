@@ -16,4 +16,4 @@ Trabalho com:
 
 ## 📫 Contato
 
-- [LinkedIn]([https://www.linkedin.com/in/seu-usuario](https://www.linkedin.com/in/danielle-olv/))
+- [LinkedIn](https://www.linkedin.com/in/danielle-olv/)
