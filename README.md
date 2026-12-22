@@ -1,4 +1,4 @@
-# Prazer! Eu sou a Danielle 👋
+# Bem-vindo(a) ao meu GitHub 👋
 
 ## 🔎 Sobre mim
 
